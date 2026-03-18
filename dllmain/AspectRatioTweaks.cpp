@@ -162,8 +162,8 @@ void re4t::init::AspectRatioTweaks()
 			float fNewAspectRatio = fGameDisplayAspectRatio / fDefaultAspectRatio;
 			float fNewEngineWidthScale = fNewEngineAspectRatio * fDefaultEngineWidthScale;
 
-			double fMapIconsPosOffset = 0.040 * ((double)fGameWidth - ((double)fDefaultEngineAspectRatio * (double)fGameHeight));
-			fNewMapIconsPos = fDefaultMapIconsPos + fMapIconsPosOffset;
+			fNewMapIconsPos = 104.3 * std::log10(fGameDisplayAspectRatio) + 293.94;
+			double fMapIconsPosOffset = fNewMapIconsPos - fDefaultMapIconsPos;
 
 			double fNewEsp18Height = 0.50068 / fNewAspectRatio;
 
